@@ -1,0 +1,93 @@
+html,body{
+    height: 100%;
+    margin: 0;
+    font-size: 18px;
+    font-family: "lato", sans-serif;
+    font-weight: 500;
+    line-height:2.0em;
+    color: #666;
+}
+.pimg1{
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/051/167/728/small_2x/the-football-stadium-is-empty-during-the-day-clean-grass-no-markings-copy-space-horizontal-format-photo.jpg);
+    min-height: 100%;
+    position: relative;
+    background-position:center;
+    background-size:cover;
+    background-repeat: no-repeat;
+
+}
+
+
+.pimg2{
+    background-image: url(https://static.vecteezy.com/system/resources/previews/001/781/278/non_2x/soccer-ball-soars-into-goal-net-free-photo.jpg);
+    min-height: 400px;
+}
+
+
+
+.pimg3{
+    background-image: url(https://i.pinimg.com/736x/83/d2/fd/83d2fdf45dc2a1b86d13770a730aa7e4.jpg);
+    min-height: 400px;
+}
+
+.pimg1,
+.pimg2,
+.pimg3{
+    position: relative;
+    background-position:center;
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+
+.textby{
+    background-color: rgb(219, 255, 17);
+    color: #000;
+    border-radius: 80px;
+    
+}
+
+
+.ptext{
+    position: absolute;
+    top:45%;
+    width: 100%;
+    text-align: center;
+    letter-spacing: 7px;
+    font-size: 28px;
+    
+}
+.textbg{
+    background-color: rgb(252, 9, 9);
+    color: white;
+    border-radius: 90px;
+   
+}
+.textbk{
+    background-color: rgb(6, 42, 245);
+    color: white;
+    border-radius: 80px;
+}
+
+.section{
+    padding: 60px 80px;
+    text-align: center;
+}
+
+.section_light{
+    background-color: #282e34;
+    color:whitesmoke;
+}
+
+.section_dark{
+    background-color: rgb(15, 8, 8);
+    color:white;
+}
+
+.section_smoke{
+    background-color:rgb(7, 8, 46) ;
+    color: white;
+}
+footer{
+    background-color: #000;
+    text-align: center;
+}
